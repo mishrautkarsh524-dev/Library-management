@@ -1,0 +1,12 @@
+# Compiled executable files
+*.exe
+*.out
+
+# Backup files
+*backup.cpp
+
+# VS Code temporary files
+.vscode/
+
+# Temporary files
+*.tmp
